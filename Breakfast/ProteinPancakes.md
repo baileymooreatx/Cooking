@@ -1,8 +1,8 @@
 # Protein Pancakes  
 
-**Yields:** 4–6 pancakes
-**Prep:** 5 min
-**Cook:** 10 min
+**Yields:** 4 to 6 pancakes  
+**Prep:** 5 min  
+**Cook:** 10 min  
 
 ### Ingredients
 
