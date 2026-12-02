@@ -1,10 +1,26 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Cheese Blintzes](#cheese-blintzes)
+  - [Ingredients](#ingredients)
+    - [Crêpe batter](#cr%C3%AApe-batter)
+    - [Cheese Filling](#cheese-filling)
+  - [Instructions](#instructions)
+  - [Substitute Non-nutritive Sweetener](#substitute-non-nutritive-sweetener)
+    - [Caveats](#caveats)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Cheese Blintzes
 
 Cheese blintzes are thin crêpes filled with a sweet, creamy cheese mixture,
 rolled up and pan-fried. Here's a reliable recipe that yields ~10 blintzes 
 in ~90 minutes.
 
-## Crêpe batter
+## Ingredients  
+
+### Crêpe batter
 
 | **Amount**    | **Ingredient**         |
 |:--------------|:-----------------------|
@@ -17,16 +33,16 @@ in ~90 minutes.
 | ½ tsp         | Salt                   |
 | ¼ tsp         | Vanilla Extract        |
 
-## Cheese Filling
+### Cheese Filling
 
-| **Amount**                 | **Ingredient**                              |
-|:---------------------------|:--------------------------------------------|
-| 1½ cups (~13.5 oz)         | Ricotta Cheese (strain overnight if watery) |
-| ½ cup (½ of an 8 oz block) | Cream Cheese (room temperature)             |
-| 1                          | Large Egg                                   |
-| 3 Tablespoons              | Powdered Erythritol                         |
-| Zest of one                | Medium Lemon                                |
-| A pinch                    | Salt                                        |
+| **Amount**                 | **Ingredient**                                                                |
+|:---------------------------|:------------------------------------------------------------------------------|
+| 1½ cups (~13.5 oz)         | [Ricotta Cheese](../InstantPot/RicottaCheese.md) (strain overnight if watery) |
+| ½ cup (½ of an 8 oz block) | Cream Cheese (room temperature)                                               |
+| 1                          | Large Egg                                                                     |
+| 3 Tablespoons              | Powdered Erythritol                                                           |
+| Zest of one                | Medium Lemon                                                                  |
+| A pinch                    | Salt                                                                          |
 
 ## Instructions
 
